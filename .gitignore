@@ -1,0 +1,6 @@
+api/target/
+ui/node_modules/
+ui/dist/
+.idea/
+.vscode/
+*.iml
